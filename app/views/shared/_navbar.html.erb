@@ -1,0 +1,22 @@
+<nav class="bg-white shadow p-4">
+  <div class="max-w-7xl mx-auto flex items-center justify-between">
+    <%= link_to root_path, class: "flex items-center gap-2" do %>
+      <span class="font-bold">Hurricane Promotions</span>
+    <% end %>
+
+    <div class="flex items-center gap-6">
+      <%= link_to products_path, class: "flex items-center gap-1 text-gray-700" do %>
+        <%= heroicon "home", variant: :outline, options: { width: 20, height: 20, class: "inline-block align-middle" } %>
+        <span>Products</span>
+      <% end %>
+      <%= link_to cart_path, class: "flex items-center gap-1 text-gray-700 hover:text-indigo-600" do %>
+        <%= heroicon "shopping-cart", variant: :outline, options: { width: 20, height: 20, class: "inline-block align-middle" } %>
+        <span>Cart</span>
+      <% end %>
+      <%= link_to "/admin", class: "flex items-center gap-1 text-gray-700 hover:text-indigo-600" do %>
+        <%= heroicon "cog-6-tooth", variant: :outline, options: { width: 20, height: 20, class: "inline-block align-middle" } %>
+        <span>Admin</span>
+      <% end %>
+    </div>
+  </div>
+</nav>
